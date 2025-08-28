@@ -1,0 +1,24 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="ReparacionesWebForms.Site" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Reparaciones - WebForms</title>
+    <link href="Styles/site.css" rel="stylesheet" />
+</head>
+<body>
+<form id="form1" runat="server">
+    <div class="topbar">
+        <a runat="server" href="~/Default.aspx">Inicio</a> |
+        <a runat="server" href="~/Pages/Usuarios.aspx">Usuarios</a> |
+        <a runat="server" href="~/Pages/Equipos.aspx">Equipos</a> |
+        <a runat="server" href="~/Pages/Reparaciones.aspx">Reparaciones</a> |
+        <a runat="server" href="~/Pages/Tecnicos.aspx">Técnicos</a> |
+        <a runat="server" href="~/Pages/Asignaciones.aspx">Asignaciones</a> |
+        <a runat="server" href="~/Pages/DetallesReparacion.aspx">Detalles</a> |
+        <a runat="server" href="~/Pages/Reportes.aspx">Reportes</a> |
+        <a runat="server" href="~/Login.aspx">Login</a>
+    </div>
+    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+</form>
+</body>
+</html>

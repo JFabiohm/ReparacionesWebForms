@@ -1,0 +1,68 @@
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.0</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9C0C3C8E-2B0B-4A40-9E1D-0C8E3E66A1F5}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>ReparacionesWebForms</RootNamespace>
+    <AssemblyName>ReparacionesWebForms</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="Web.config" />
+    <Content Include="Global.asax" />
+    <Content Include="Site.Master" />
+    <Content Include="Default.aspx" />
+    <Content Include="Login.aspx" />
+    <Content Include="Styles\site.css" />
+    <Content Include="Scripts\site.js" />
+    <Content Include="Pages\Usuarios.aspx" />
+    <Content Include="Pages\Tecnicos.aspx" />
+    <Content Include="Pages\Equipos.aspx" />
+    <Content Include="Pages\Reparaciones.aspx" />
+    <Content Include="Pages\Asignaciones.aspx" />
+    <Content Include="Pages\DetallesReparacion.aspx" />
+    <Content Include="Database\ReparacionesDB.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Site.Master.cs" />
+    <Compile Include="Default.aspx.cs" />
+    <Compile Include="Login.aspx.cs" />
+    <Compile Include="Pages\Usuarios.aspx.cs" />
+    <Compile Include="Pages\Tecnicos.aspx.cs" />
+    <Compile Include="Pages\Equipos.aspx.cs" />
+    <Compile Include="Pages\Reparaciones.aspx.cs" />
+    <Compile Include="Pages\Asignaciones.aspx.cs" />
+    <Compile Include="Pages\DetallesReparacion.aspx.cs" />
+    <Compile Include="App_Code\Data.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>0</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:56313/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
